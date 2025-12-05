@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36414.22 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "sterownik", "sterownik\sterownik.csproj", "{E87EEBBE-1EAA-46F7-BC98-F1B2C13F2800}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{E87EEBBE-1EAA-46F7-BC98-F1B2C13F2800}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E87EEBBE-1EAA-46F7-BC98-F1B2C13F2800}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E87EEBBE-1EAA-46F7-BC98-F1B2C13F2800}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E87EEBBE-1EAA-46F7-BC98-F1B2C13F2800}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {E8A935FB-3D7C-44E8-B26D-97D1141B5B3E}
+	EndGlobalSection
+EndGlobal

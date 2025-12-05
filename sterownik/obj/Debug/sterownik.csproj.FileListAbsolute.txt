@@ -1,0 +1,8 @@
+C:\Users\5m\Desktop\egzamin\mobilna\sterownik\sterownik\bin\Debug\sterownik.exe.config
+C:\Users\5m\Desktop\egzamin\mobilna\sterownik\sterownik\bin\Debug\sterownik.exe
+C:\Users\5m\Desktop\egzamin\mobilna\sterownik\sterownik\bin\Debug\sterownik.pdb
+C:\Users\5m\Desktop\egzamin\mobilna\sterownik\sterownik\obj\Debug\sterownik.csproj.AssemblyReference.cache
+C:\Users\5m\Desktop\egzamin\mobilna\sterownik\sterownik\obj\Debug\sterownik.csproj.CoreCompileInputs.cache
+C:\Users\5m\Desktop\egzamin\mobilna\sterownik\sterownik\obj\Debug\sterownik.exe
+C:\Users\5m\Desktop\egzamin\mobilna\sterownik\sterownik\obj\Debug\sterownik.pdb
+C:\Users\5m\Desktop\egzamin\mobilna\sterownik\sterownik\obj\Debug\sterownik.exe.config
